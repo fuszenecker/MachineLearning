@@ -2,16 +2,16 @@
 
 ## Dependencies
 
-⚠️ TensorFlow must be exactly **2.3.1**.
+⚠️ ML.NET 5 and 6 need TensorFlow **2.11.4**; ML.NET 2 and 3 need **2.3.1**.
 
 ```xml
-<PackageReference Include="Microsoft.ML" Version="2.0.1" />
-<PackageReference Include="Microsoft.ML.ImageAnalytics" Version="2.0.1" />
-<PackageReference Include="Microsoft.ML.Vision" Version="2.0.1" />
-<PackageReference Include="SciSharp.TensorFlow.Redist-Linux-GPU" Version="2.3.1" />
+<PackageReference Include="Microsoft.ML" Version="6.0.0" />
+<PackageReference Include="Microsoft.ML.ImageAnalytics" Version="6.0.0" />
+<PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
+<PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.11.4" />
 ```
 
-or `<PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.3.1" />`.
+On an NVIDIA GPU use `SciSharp.TensorFlow.Redist-Linux-GPU` instead (tried with 2.3.1 only).
 
 ## Models
 

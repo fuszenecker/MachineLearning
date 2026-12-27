@@ -59,7 +59,12 @@ dotnet run -- path/to/photo.jpg
 The program trains the model every time it starts. A measured run took 23 minutes and recognised the
 sample rose with 99.60% probability. That photo is also in the training set, so test with your own.
 
-⚠️ TensorFlow must be exactly version **2.3.1** here.
+⚠️ The version of TensorFlow has to fit ML.NET: `SciSharp.TensorFlow.Redist` **2.11.4** for ML.NET 5 and 6,
+2.3.1 for ML.NET 2 and 3.
+
+The first run downloads a pre-trained network (about 100 MB). ML.NET gives up on a slow connection
+(“Error downloading resource”); then download
+[the file](https://aka.ms/mlnet-resources/meta/resnet_v2_50_299.meta) yourself into `/tmp/MLNET/`, with the same name.
 
 ### 🐱 Objects
 

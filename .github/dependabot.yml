@@ -13,8 +13,8 @@ updates:
       minor-and-patch:
         update-types: [minor, patch]
     ignore:
-      # The training works with this TensorFlow only, see the README
+      # The version has to fit ML.NET, see the README
       - dependency-name: "SciSharp.TensorFlow.Redist*"
-      # The code uses the API of SkiaSharp 2
+      # The version has to fit Microsoft.ML.ImageAnalytics
       - dependency-name: "SkiaSharp*"
         update-types: ["version-update:semver-major"]
