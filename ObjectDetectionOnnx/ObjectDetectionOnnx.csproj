@@ -14,8 +14,8 @@
     <PackageReference Include="Microsoft.ML.OnnxTransformer" Version="6.0.0" />
     <PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
     <!-- Pinned: ML.NET pulls in 2.88.3, which is vulnerable (GHSA-j7hp-h8jx-5ppr). -->
-    <PackageReference Include="SkiaSharp" Version="3.119.2" />
-    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="3.119.2" />
+    <PackageReference Include="SkiaSharp" Version="3.119.4" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="3.119.4" />
     <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.11.4" />
   </ItemGroup>
 
