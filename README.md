@@ -12,8 +12,8 @@ in a C# console application with [ML.NET](https://learn.microsoft.com/dotnet/mac
 
 ## Quick start
 
-You need a .NET SDK. The projects target .NET 8; with only a newer runtime installed, set
-`DOTNET_ROLL_FORWARD=Major` first.
+You need a .NET SDK. The projects target .NET 10, except ObjectDetectionOnnx, which stays
+on .NET 8 because of its Flatpak build. To run that one on a newer runtime, set `DOTNET_ROLL_FORWARD=Major`.
 
 ```bash
 git clone git@github.com:fuszenecker/MachineLearning.git    # about 500 MB, because of the images
